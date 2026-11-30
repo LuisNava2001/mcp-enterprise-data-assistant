@@ -4,6 +4,8 @@ A Model Context Protocol (MCP) server, client and agent for a fictional company'
 read-only tools run behind bearer-token authentication; row scope, tax-id masking and argument checks are enforced
 in the server, and a deterministic harness evaluates 50 questions end to end over real HTTP.
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/luisnava2001-mcp-enterprise-data-assistant-y3fh3k?v=9f7a7aff0b051a6d0ebdb71b5410a4a3)](https://m8ven.ai/mcp/luisnava2001-mcp-enterprise-data-assistant-y3fh3k?s=readme)
+
 ![Offline demo: evaluation metrics, and an invoice outside the caller's scope returned by the server as NOT_FOUND](docs/img/demo-overview.png)
 
 **Stack:** Python 3.11+ · MCP Python SDK 2.3 (Streamable HTTP) · Pydantic v2 · SQLite · PyJWT · pytest · GitHub
